@@ -76,6 +76,11 @@
   thead th.current .date{color:#4a2300}
   td.current{font-weight:600}
   .note{font-size:.95rem;color:var(--muted);margin-top:1rem}
+  .family-callout{margin-top:1.75rem;background:#fff0e4;border:2px solid var(--sun);border-radius:12px;padding:1.5rem 1.6rem}
+  .family-callout p{margin:0 0 1rem;font-size:1.15rem}
+  .family-callout .family-head{font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--lake);margin-bottom:.35rem;line-height:1.2}
+  .family-callout p a{color:var(--lake);font-weight:600;text-underline-offset:3px;overflow-wrap:anywhere}
+  .family-callout p a:hover{color:var(--pine)}
 
   /* Closing call to action */
   .cta{background:var(--lake);color:#fff;text-align:center;padding:4rem 0}
@@ -125,9 +130,9 @@
           <thead>
             <tr>
               <th scope="col">Occupancy</th>
-              <th scope="col" data-tier="1"><span class="tier">Early Bird</span><span class="date">Register by Feb 15</span></th>
-              <th scope="col" data-tier="2"><span class="tier">Second Level</span><span class="date">Register by Apr 1</span></th>
-              <th scope="col" data-tier="3"><span class="tier">Final Price</span><span class="date">Register by May 5</span></th>
+              <th scope="col" data-tier="1"><span class="tier">Extra Early Bird</span><span class="date">Register by Feb 15</span></th>
+              <th scope="col" data-tier="2"><span class="tier">Early Bird</span><span class="date">Register by Apr 1</span></th>
+              <th scope="col" data-tier="3"><span class="tier">Standard</span><span class="date">Register by May 5</span></th>
             </tr>
           </thead>
           <tbody>
@@ -139,6 +144,11 @@
         </table>
       </div>
       <p class="note">Single, double, triple and quad refer to how many people share a room.</p>
+      <div class="family-callout">
+        <p class="family-head">Bringing family?</p>
+        <p>Family pricing varies. Email <a href="mailto:c.sullivan@ifiusa.org">c.sullivan@ifiusa.org</a> for a specific quote.</p>
+        <a class="btn dark" href="mailto:c.sullivan@ifiusa.org?subject=Family%20pricing%20for%20IFI%20Staff%20Retreat%202027">Email for a family quote</a>
+      </div>
     </section>
   </div>
 
@@ -160,9 +170,9 @@
   // To change a deadline, edit the date here and the matching label in the table.
   (function () {
     var deadlines = [
-      { tier: 1, end: new Date(2027, 1, 15, 23, 59, 59), name: "Early Bird", label: "February 15" },
-      { tier: 2, end: new Date(2027, 3, 1, 23, 59, 59),  name: "Second Level", label: "April 1" },
-      { tier: 3, end: new Date(2027, 4, 5, 23, 59, 59),  name: "Final Price", label: "May 5" }
+      { tier: 1, end: new Date(2027, 1, 15, 23, 59, 59), name: "Extra Early Bird", label: "February 15" },
+      { tier: 2, end: new Date(2027, 3, 1, 23, 59, 59),  name: "Early Bird", label: "April 1" },
+      { tier: 3, end: new Date(2027, 4, 5, 23, 59, 59),  name: "Standard", label: "May 5" }
     ];
     var now = new Date();
     var active = null;
@@ -176,7 +186,7 @@
       });
       status.textContent = "Right now: " + active.name + " pricing, through " + active.label + ".";
     } else {
-      status.textContent = "The final price deadline (May 5) has passed. Contact the retreat organizers about registering.";
+      status.textContent = "The last registration deadline (May 5) has passed. Contact the retreat organizers about registering.";
     }
   })();
 </script>
