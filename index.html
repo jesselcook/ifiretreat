@@ -76,6 +76,11 @@
   thead th.current .date{color:#4a2300}
   td.current{font-weight:600}
   .note{font-size:.95rem;color:var(--muted);margin-top:1rem}
+  .room{margin:2rem 0 0;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:1.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem}
+  .room img{width:100%;height:auto;display:block;border-radius:8px}
+  .room figcaption p{margin:0;font-size:1.05rem}
+  .room .room-head{font-family:var(--serif);font-size:1.4rem;font-weight:700;color:var(--lake);margin-bottom:.4rem;line-height:1.2}
+  @media (max-width:700px){.room{grid-template-columns:1fr}.room figcaption{padding:0 .25rem .25rem}}
   .family-callout{margin-top:1.75rem;background:#fff0e4;border:2px solid var(--sun);border-radius:12px;padding:1.5rem 1.6rem}
   .family-callout p{margin:0 0 1rem;font-size:1.15rem}
   .family-callout .family-head{font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--lake);margin-bottom:.35rem;line-height:1.2}
@@ -144,6 +149,14 @@
         </table>
       </div>
       <p class="note">Single, double, triple and quad refer to how many people share a room.</p>
+      <figure class="room">
+        <img src="ljbeds.jpg" alt="A Lambuth Inn guest room with two large beds, a nightstand and lamp between them, and a window looking out on green trees" width="1139" height="762" loading="lazy">
+        <figcaption>
+          <p class="room-head">What the rooms look like</p>
+          <p>Lambuth Inn rooms typically have two beds. If you’re rooming with others, plan on sharing a bed with a roommate.</p>
+        </figcaption>
+      </figure>
+
       <div class="family-callout">
         <p class="family-head">Bringing family?</p>
         <p>Family pricing varies. Email <a href="mailto:c.sullivan@ifiusa.org">c.sullivan@ifiusa.org</a> for a specific quote.</p>
