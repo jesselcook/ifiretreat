@@ -82,10 +82,6 @@
   .room figcaption p{margin:0;font-size:1.05rem}
   .room .room-head{font-family:var(--serif);font-size:1.4rem;font-weight:700;color:var(--lake);margin-bottom:.4rem;line-height:1.2}
   @media (max-width:700px){.room{grid-template-columns:1fr}.room figcaption{padding:0 .25rem .25rem}}
-  .kids-meals{margin-top:1.25rem;background:#eef7ec;border-left:5px solid var(--pine);border-radius:6px;padding:1.1rem 1.3rem}
-  .kids-meals h3{margin:0 0 .5rem;font-family:var(--serif);font-size:1.3rem;color:var(--lake);line-height:1.2}
-  .kids-meals p{margin:0 0 .6rem}
-  .kids-meals p:last-child{margin-bottom:0}
   .payment{margin-top:2.25rem}
   .payment h3{font-family:var(--serif);font-size:clamp(1.5rem,3vw,1.9rem);color:var(--lake);margin:0 0 .4rem;line-height:1.2}
   .pay-lede{margin:0 0 1.25rem;font-size:1.1rem;font-weight:500}
@@ -103,6 +99,10 @@
   .pay-notice strong{color:var(--lake)}
   .family-callout{margin-top:1.75rem;background:#fff0e4;border:2px solid var(--sun);border-radius:12px;padding:1.5rem 1.6rem}
   .family-callout p{margin:0 0 1rem;font-size:1.15rem}
+  .family-callout p:last-child{margin-bottom:0}
+  .kids-rates{margin:.25rem 0 1rem;padding-left:1.25rem;font-size:1.1rem}
+  .kids-rates li{margin:.2rem 0}
+  .kids-rates strong{color:var(--lake)}
   .family-callout .family-head{font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--lake);margin-bottom:.35rem;line-height:1.2}
   .family-callout p a{color:var(--lake);font-weight:600;text-underline-offset:3px;overflow-wrap:anywhere}
   .family-callout p a:hover{color:var(--pine)}
@@ -111,6 +111,9 @@
   .cta{background:var(--lake);color:#fff;text-align:center;padding:4rem 0}
   .cta h2{font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.5rem);margin:0 0 .75rem}
   .cta p{margin:0 auto 1.75rem;max-width:46ch;color:#d6e4f5}
+  .cta .cta-contact{margin:1.75rem auto 0;font-size:1rem}
+  .cta-contact a{color:#fff;font-weight:600;text-underline-offset:3px;overflow-wrap:anywhere}
+  .cta-contact a:hover{color:#ffd2b3}
   footer{padding:1.75rem 0;text-align:center;color:var(--muted);font-size:.9rem}
 
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
@@ -155,7 +158,7 @@
           <caption>Retreat price per person by occupancy and registration deadline</caption>
           <thead>
             <tr>
-              <th scope="col">Occupancy</th>
+              <th scope="col"><span class="tier">Occupancy</span><span class="date">Kids 11 and under not counted</span></th>
               <th scope="col" data-tier="1"><span class="tier">Extra Early Bird</span><span class="date">Register by Feb 15</span></th>
               <th scope="col" data-tier="2"><span class="tier">Early Bird</span><span class="date">Register by Apr 1</span></th>
               <th scope="col" data-tier="3"><span class="tier">Standard</span><span class="date">Register by May 5</span></th>
@@ -169,17 +172,16 @@
           </tbody>
         </table>
       </div>
+      <p class="note">Single, double, triple and quad refer to how many people share a room.</p>
       <div class="family-callout">
         <p class="family-head">Bringing family?</p>
-        <p>Family pricing varies. Email <a href="mailto:c.sullivan@ifiusa.org">c.sullivan@ifiusa.org</a> for a specific quote.</p>
-        <a class="btn dark" href="mailto:c.sullivan@ifiusa.org?subject=Family%20pricing%20for%20IFI%20Staff%20Retreat%202027">Email for a family quote</a>
+        <ul class="kids-rates">
+          <li><strong>Kids 11 and under</strong> stay free (lodging)</li>
+          <li><strong>Kids 5 to 11</strong> eat for $10 per meal</li>
+          <li><strong>Kids 4 and under</strong> eat free</li>
+        </ul>
+        <p>Options for adjoining rooms are available in the registration.</p>
       </div>
-      <aside class="kids-meals" aria-labelledby="kids-meals-title">
-        <h3 id="kids-meals-title">Meals for children ages 5–11</h3>
-        <p>You only pay for the meals your child eats, at <strong>$10 per meal</strong>. There’s no need to pre-pay all 7 if your child will eat some meals off-site or with family.</p>
-        <p>Before <strong>June 3, 2027</strong>, we’ll ask which meals your child plans to eat. After the retreat, we’ll charge your IFI staff or department account, or send you an invoice. Any meals you confirm by June 3 are charged even if your child doesn’t eat them.</p>
-      </aside>
-
       <section class="payment" aria-labelledby="payment-title">
         <h3 id="payment-title">How payment works</h3>
         <p class="pay-lede">No payment is taken when you register. Your price is set by the date you register, and payment comes later.</p>
@@ -203,7 +205,6 @@
           <p><strong>Please don’t use your Divvy card.</strong> It’s charged back to your staff account anyway, plus a 3% fee. Choose the staff account option instead.</p>
         </div>
       </section>
-      <p class="note">Single, double, triple and quad refer to how many people share a room.</p>
       <figure class="room">
         <img src="ljbeds.jpg" alt="A Lambuth Inn guest room with two large beds, a nightstand and lamp between them, and a window looking out on green trees" width="1139" height="762" loading="lazy">
         <figcaption>
@@ -220,6 +221,7 @@
       <h2 id="cta-title">Ready to join us at the lake?</h2>
       <p>Registration is handled through Planning Center. <strong style="color:#fff">No payment is due when you register.</strong> Staff account funds are transferred after your pricing deadline. Please don’t use your Divvy card.</p>
       <a class="btn" href="https://ifi.churchcenter.com/registrations/events/4042658" id="register2">Register now</a>
+      <p class="cta-contact">For questions regarding registration, please reach out to <a href="mailto:c.sullivan@ifiusa.org">c.sullivan@ifiusa.org</a>.</p>
     </div>
   </section>
 </main>
