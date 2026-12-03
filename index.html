@@ -42,6 +42,7 @@
   .btn:hover{background:#f58a47;transform:translateY(-2px)}
   .btn.dark{background:var(--lake);color:#fff}
   .btn.dark:hover{background:var(--pine)}
+  .hero-note{margin:.9rem 0 0;font-size:.95rem;color:#e6f1fa}
   .brand{display:flex;align-items:center;gap:.8rem;margin-bottom:clamp(2rem,6vw,3.5rem);font-weight:600;font-size:1.1rem}
   .brand img{width:56px;height:56px;border-radius:50%;background:#fff;padding:2px}
 
@@ -81,6 +82,18 @@
   .room figcaption p{margin:0;font-size:1.05rem}
   .room .room-head{font-family:var(--serif);font-size:1.4rem;font-weight:700;color:var(--lake);margin-bottom:.4rem;line-height:1.2}
   @media (max-width:700px){.room{grid-template-columns:1fr}.room figcaption{padding:0 .25rem .25rem}}
+  .payment{margin-top:2.25rem}
+  .payment h3{font-family:var(--serif);font-size:clamp(1.5rem,3vw,1.9rem);color:var(--lake);margin:0 0 .4rem;line-height:1.2}
+  .pay-lede{margin:0 0 1.25rem;font-size:1.1rem;font-weight:500}
+  .pay-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem}
+  .pay-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.3rem 1.4rem}
+  .pay-card h4{margin:0 0 .6rem;font-size:1.1rem;color:var(--lake)}
+  .pay-card h4 span{font-weight:400;color:var(--muted)}
+  .pay-card p{margin:0 0 .75rem}
+  .pay-card p:last-child{margin-bottom:0}
+  .pay-dates{list-style:none;margin:0;padding:0}
+  .pay-dates li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;padding:.6rem 0;border-top:1px solid var(--line)}
+  .pay-dates strong{color:var(--lake)}
   .pay-notice{margin-top:1.25rem;background:var(--mist);border-left:5px solid var(--lake);border-radius:6px;padding:1rem 1.2rem}
   .pay-notice p{margin:0;font-size:1.05rem}
   .pay-notice strong{color:var(--lake)}
@@ -110,6 +123,7 @@
     <p class="meta"><strong>Lake Junaluska</strong> · Lambuth Inn<br>June 14–17, 2027</p>
     <!-- REGISTER_URL: Planning Center registration link (also used in the closing Register button) -->
     <a class="btn" href="https://ifi.churchcenter.com/registrations/events/4042658" id="register">Register now</a>
+    <p class="hero-note">No payment is due when you register.</p>
   </div>
   <svg class="ridges" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 150 L120 90 L240 140 L380 60 L520 130 L650 80 L800 150 L940 70 L1080 130 L1220 85 L1340 130 L1440 100 L1440 300 L0 300Z" fill="#14a9c9" opacity=".6"/>
@@ -156,9 +170,29 @@
         <p>Family pricing varies. Email <a href="mailto:c.sullivan@ifiusa.org">c.sullivan@ifiusa.org</a> for a specific quote.</p>
         <a class="btn dark" href="mailto:c.sullivan@ifiusa.org?subject=Family%20pricing%20for%20IFI%20Staff%20Retreat%202027">Email for a family quote</a>
       </div>
-      <div class="pay-notice" role="note">
-        <p><strong>Please don’t use your Divvy card to register.</strong> It adds unnecessary fees. If you’d like to pay from your IFI staff account, choose that option on the registration form and we’ll transfer the funds for you. You can also pay with a debit or credit card.</p>
-      </div>
+      <section class="payment" aria-labelledby="payment-title">
+        <h3 id="payment-title">How payment works</h3>
+        <p class="pay-lede">No payment is taken when you register. Your price is set by the date you register, and payment comes later.</p>
+        <div class="pay-grid">
+          <div class="pay-card">
+            <h4>Paying from your IFI staff account <span>(most staff)</span></h4>
+            <p>Choose the staff account option on the registration form, and we’ll transfer the funds for you:</p>
+            <ul class="pay-dates">
+              <li><span>Register by <strong>Feb 15</strong> (Extra Early Bird)</span><span>Transferred <strong>Feb 28</strong></span></li>
+              <li><span>Register by <strong>Apr 1</strong> (Early Bird)</span><span>Transferred <strong>Apr 30</strong></span></li>
+              <li><span>Register by <strong>May 5</strong> (Standard)</span><span>Transferred <strong>after the retreat</strong></span></li>
+            </ul>
+          </div>
+          <div class="pay-card">
+            <h4>Paying by personal debit or credit card</h4>
+            <p>For guests without a staff account (spouses, volunteers and children 12 and over), and for staff who don’t have enough in their staff account.</p>
+            <p>We’ll send you a payment request after your registration deadline passes. Personal card payments can’t be reimbursed from a staff account later.</p>
+          </div>
+        </div>
+        <div class="pay-notice" role="note">
+          <p><strong>Please don’t use your Divvy card.</strong> It’s charged back to your staff account anyway, plus a 3% fee. Choose the staff account option instead.</p>
+        </div>
+      </section>
       <p class="note">Single, double, triple and quad refer to how many people share a room.</p>
       <figure class="room">
         <img src="ljbeds.jpg" alt="A Lambuth Inn guest room with two large beds, a nightstand and lamp between them, and a window looking out on green trees" width="1139" height="762" loading="lazy">
@@ -174,7 +208,7 @@
   <section class="cta" aria-labelledby="cta-title">
     <div class="wrap">
       <h2 id="cta-title">Ready to join us at the lake?</h2>
-      <p>Registration and payment are handled through Planning Center. To pay from your IFI staff account, choose that option on the form and we’ll transfer the funds. Please don’t use your Divvy card.</p>
+      <p>Registration is handled through Planning Center. <strong style="color:#fff">No payment is due when you register.</strong> Staff account funds are transferred after your pricing deadline. Please don’t use your Divvy card.</p>
       <a class="btn" href="https://ifi.churchcenter.com/registrations/events/4042658" id="register2">Register now</a>
     </div>
   </section>
